@@ -1,0 +1,12 @@
+# Secrets and credentials
+*.pem
+*.key
+*kubeconfig*
+.env
+
+# Ansible retry files
+*.retry
+
+# Packet captures (exclude all .pcap except baseline samples)
+*.pcap
+!docs/captures/sample_*.pcap
